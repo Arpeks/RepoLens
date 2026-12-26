@@ -59,6 +59,7 @@ RepoLens добавляет в шапку любого репозитория Gi
 | Icon 128×128 | `assets/icon-128.png` |
 | Screenshot 1 | `assets/screenshot-1-github-header.png` |
 | Screenshot 2 | `assets/screenshot-2-popup.png` |
+| Screenshot 3 (EN popup) | `assets/screenshot-3-popup.png` |
 | Promo small 440×280 | `assets/promo-small-440x280.png` |
 | Promo large 920×680 | `assets/promo-large-920x680.png` |
 
