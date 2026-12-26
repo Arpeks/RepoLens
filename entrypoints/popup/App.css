@@ -198,10 +198,6 @@ input:checked + .toggle-slider::before {
   margin: 0;
 }
 
-.author-info {
-  margin-top: 6px !important;
-}
-
 .author-info a {
   color: var(--accent);
   font-weight: 500;

@@ -9,8 +9,7 @@ export default {
   },
   settings: {
     showDeepWiki: 'Показывать кнопку DeepWiki',
-    showGitDiagram: 'Показывать кнопку GitDiagram',
-    autoSave: 'Настройки сохраняются автоматически • Обновите страницу для применения'
+    showGitDiagram: 'Показывать кнопку GitDiagram'
   },
   loading: 'Загрузка...',
   author: {

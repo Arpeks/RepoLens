@@ -203,7 +203,6 @@ function App() {
       </section>
 
       <footer className="footer">
-        <p>{t('settings.autoSave')}</p>
         <p className="author-info">
           <span>{t('author.createdBy')} </span>
           <a href="https://github.com/ArpeksMenethil" target="_blank" rel="noopener noreferrer">
