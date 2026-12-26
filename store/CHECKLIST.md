@@ -22,7 +22,7 @@
 4. **Graphics.** Загрузить иконку 128×128, два скриншота, промо-плитки (small/large).
 5. **Privacy practices.**
    - Данные не собираются → отметить «does not collect or use user data» (настройки лежат локально в `chrome.storage.sync`).
-   - Single purpose: «Add DeepWiki and GitDiagram buttons to GitHub repository headers».
+   - Single purpose и обоснования разрешений (storage, хост github.com) — готовые тексты в `store/PERMISSIONS.md`.
    - Affiliate/remote code: нет (весь код в пакете).
    - Privacy policy URL: страница `docs/privacy.html` после включения GitHub Pages (см. ниже) либо любой свой хост.
 6. **Submit for review.** Проверка обычно от нескольких часов до пары дней; статус видно в dashboard.
