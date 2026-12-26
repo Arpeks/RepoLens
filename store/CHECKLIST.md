@@ -33,6 +33,19 @@ Settings репозитория `Arpeks/RepoLens` → Pages → Source: `main`, 
 URL политики: `https://arpeks.github.io/RepoLens/privacy.html`
 (в dashboard Pages может появиться задержка до минуты после сохранения).
 
+## Подпись обновлений (Verified CRX Uploads)
+
+Дашборд требует подписывать обновления ключом разработчика (RSA-2048).
+
+- Пара ключей: `~/Keys/repolens-cws/privatekey.pem` (chmod 600) и `publickey.pem`.
+  **Никогда** не коммитить в репозиторий, не загружать в Google Account и публичные хранилища.
+- Однократно: dashboard → вкладка **Package** → секция **Verified CRX Uploads** → **Opt In** →
+  вставить содержимое `publickey.pem`.
+- Подпись пакета: `npm run sign` (build + `chromium --pack-extension`) → `.output/chrome-mv3.crx`.
+  Загружать на dashboard именно `.crx` (кнопка Upload New Package), не zip.
+- Каждая новая версия: `npm run sign` → загрузить свежий `.crx`.
+- Warning: потеря приватного ключа = обращение в CWS support, замена до одной недели.
+
 ## Обновления версии
 
 1. Bump `version` в `package.json`.

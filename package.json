@@ -11,6 +11,7 @@
     "build:firefox": "wxt build -b firefox",
     "zip": "wxt zip",
     "zip:firefox": "wxt zip -b firefox",
+    "sign": "wxt build && chromium --pack-extension=.output/chrome-mv3 --pack-extension-key=\"$HOME/Keys/repolens-cws/privatekey.pem\"",
     "compile": "tsc --noEmit",
     "postinstall": "wxt prepare"
   },
