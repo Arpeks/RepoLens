@@ -1,46 +1,46 @@
 # RepoLens
 
-A browser extension that helps you understand GitHub repository code faster: it adds **DeepWiki** and **GitDiagram** buttons right to the repository header.
+Расширение для браузера, которое помогает быстрее разбирать код GitHub-репозиториев: добавляет кнопки **DeepWiki** и **GitDiagram** прямо в шапку репозитория.
 
-## Features
+## Возможности
 
-- **DeepWiki button** — opens the DeepWiki page for the current repository to explore its code structure and documentation
-- **GitDiagram button** — opens the GitDiagram page to visualize code relationships
-- Works with GitHub's current header design (the legacy design is supported too)
-- Buttons re-appear after client-side (Turbo/React) navigation
-- English and Russian interface; the extension follows your browser language by default
-- Show/hide each button from the extension popup
+- **Кнопка DeepWiki** — открывает страницу DeepWiki текущего репозитория: структура кода и документация
+- **Кнопка GitDiagram** — открывает GitDiagram: визуализация связей в коде
+- Работает с текущим дизайном шапки GitHub (старый дизайн тоже поддерживается)
+- Кнопки возвращаются на место после клиентской навигации (Turbo/React)
+- Английский и русский интерфейс; по умолчанию следует языку браузера
+- Любую кнопку можно включить или выключить во всплывающем окне расширения
 
-## Installation
+## Установка
 
-### From source
+### Из исходников
 
-1. Clone this repository
-2. Install dependencies: `npm install`
-3. Build the extension:
+1. Клонировать репозиторий
+2. Установить зависимости: `npm install`
+3. Собрать расширение:
    - Chrome: `npm run build`
    - Firefox: `npm run build:firefox`
-4. Load it in your browser:
-   - **Chrome**: open `chrome://extensions/`, enable Developer mode, click "Load unpacked" and select the `.output/chrome-mv3/` directory
-   - **Firefox**: open `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on" and select the `manifest.json` file in the `.output/firefox-mv2/` directory
+4. Загрузить в браузер:
+   - **Chrome**: открыть `chrome://extensions/`, включить режим разработчика, нажать «Загрузить распакованное» и выбрать каталог `.output/chrome-mv3/`
+   - **Firefox**: открыть `about:debugging#/runtime/this-firefox`, нажать «Загрузить временный аддон» и выбрать файл `manifest.json` в каталоге `.output/firefox-mv2/`
 
-## Development
+## Разработка
 
 - Chrome: `npm run dev`
 - Firefox: `npm run dev:firefox`
 
-## Release
+## Релиз
 
-1. Update the version number in `package.json`
-2. Commit and create a tag:
+1. Обновить номер версии в `package.json`
+2. Сделать коммит и создать тег:
    ```bash
    git add .
    git commit -m "Prepare for release vX.Y.Z"
    git tag vX.Y.Z
    git push origin main --tags
    ```
-3. GitHub Actions will automatically build Chrome and Firefox versions and create a Release
+3. GitHub Actions автоматически соберёт Chrome- и Firefox-версии и создаст Release
 
-## Author
+## Автор
 
 [Arpeks](https://github.com/ArpeksMenethil)

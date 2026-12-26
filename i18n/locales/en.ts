@@ -8,8 +8,7 @@ export default {
     gitDiagram: 'GitDiagram'
   },
   settings: {
-    showDeepWiki: 'Show DeepWiki button',
-    showGitDiagram: 'Show GitDiagram button'
+    showButtons: 'Show buttons:'
   },
   loading: 'Loading...',
   author: {
