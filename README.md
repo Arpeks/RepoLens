@@ -41,6 +41,12 @@
    ```
 3. GitHub Actions автоматически соберёт Chrome- и Firefox-версии и создаст Release
 
+## Оригинал
+
+RepoLens — ребрендинг и современная версия расширения
+[github-master-extension](https://github.com/beilunyang/github-master-extension).
+Оригинальный автор — [BeilunYang](https://github.com/beilunyang).
+
 ## Автор
 
 [Arpeks](https://github.com/ArpeksMenethil)
