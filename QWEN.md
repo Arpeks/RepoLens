@@ -2,7 +2,7 @@
 
 Расширение для браузера (WXT + React + TypeScript, Manifest V3/V2), которое добавляет кнопки
 **DeepWiki** и **GitDiagram** в шапку репозиториев GitHub.
-Автор: [Arpeks](https://github.com/ArpeksMenethil). Оригинал расширения: [BeilunYang](https://github.com/beilunyang).
+Автор: [Arpeks](https://github.com/Arpeks). Оригинал расширения: [BeilunYang](https://github.com/beilunyang).
 
 ## Стек и соглашения
 
@@ -45,7 +45,7 @@
 
 - Формат объектов репозитория — **SHA-256** (GitHub-сервер аккаунта). Новые репозитории создавать
   только как `git init -b main --object-format=sha256`, иначе push отклоняется.
-- Remote: `git@github.com:ArpeksMenethil/RepoLens.git`.
+- Remote: `git@github.com:Arpeks/RepoLens.git`.
 - **Пушить в remote можно только после явного одобрения пользователя.** Коммиты делать локально
   спокойно; `git push` (включая push тегов и force-push) — только с разрешения пользователя.
 
