@@ -29,8 +29,8 @@
 
 ## GitHub Pages для privacy policy
 
-Settings репозитория `ArpeksMenethil/RepoLens` → Pages → Source: `main`, folder: `/docs` → Save.
-URL политики: `https://arpeksmenethil.github.io/RepoLens/privacy.html`
+Settings репозитория `Arpeks/RepoLens` → Pages → Source: `main`, folder: `/docs` → Save.
+URL политики: `https://arpeks.github.io/RepoLens/privacy.html`
 (в dashboard Pages может появиться задержка до минуты после сохранения).
 
 ## Обновления версии

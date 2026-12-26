@@ -12,7 +12,7 @@ RepoLens ("the extension") is a browser extension for GitHub.
 
 **Changes:** Any update to this policy will be published at this URL with an updated revision date.
 
-**Contact:** https://github.com/ArpeksMenethil/RepoLens/issues
+**Contact:** https://github.com/Arpeks/RepoLens/issues
 
 Revision date: 2026-12-26
 
@@ -28,6 +28,6 @@ RepoLens — браузерное расширение для GitHub.
 
 **Изменения:** Обновления политики публикуются по этому URL с новой датой ревизии.
 
-**Контакт:** https://github.com/ArpeksMenethil/RepoLens/issues
+**Контакт:** https://github.com/Arpeks/RepoLens/issues
 
 Дата ревизии: 26.12.2026

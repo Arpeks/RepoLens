@@ -49,4 +49,4 @@ RepoLens — ребрендинг и современная версия рас�
 
 ## Автор
 
-[Arpeks](https://github.com/ArpeksMenethil)
+[Arpeks](https://github.com/Arpeks)

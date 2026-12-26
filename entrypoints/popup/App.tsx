@@ -193,7 +193,7 @@ function App() {
       <footer className="footer">
         <p className="author-info">
           <span>{t('author.createdBy')} </span>
-          <a href="https://github.com/ArpeksMenethil" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/Arpeks" target="_blank" rel="noopener noreferrer">
             Arpeks
           </a>
         </p>
