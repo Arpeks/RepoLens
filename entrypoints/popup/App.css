@@ -1,6 +1,7 @@
 :root {
-  --accent: #8957e5;
-  --accent-strong: #6e40c9;
+  --accent: #0969da;
+  --accent-strong: #0550ae;
+  --ring: rgba(9, 105, 218, 0.25);
   --bg: #ffffff;
   --bg-card: #f6f8fa;
   --bg-hover: rgba(0, 0, 0, 0.04);
@@ -12,6 +13,9 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
+    --accent: #4493f8;
+    --accent-strong: #1f6feb;
+    --ring: rgba(68, 147, 248, 0.3);
     --bg: #0d1117;
     --bg-card: #151b23;
     --bg-hover: rgba(255, 255, 255, 0.06);
@@ -59,6 +63,10 @@ body {
   color: #ffffff;
 }
 
+.popup-title {
+  min-width: 0;
+}
+
 .popup-title h1 {
   margin: 0;
   font-size: 17px;
@@ -69,6 +77,35 @@ body {
 .popup-subtitle {
   font-size: 12px;
   color: var(--text-muted);
+}
+
+.lang-switch {
+  margin-left: auto;
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.flag-btn {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  cursor: pointer;
+  line-height: 0;
+  opacity: 0.55;
+  transition: opacity 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+.flag-btn:hover {
+  opacity: 0.85;
+}
+
+.flag-btn.active {
+  opacity: 1;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--ring);
 }
 
 .settings-container {
@@ -148,22 +185,6 @@ input:checked + .toggle-slider {
 
 input:checked + .toggle-slider::before {
   transform: translateX(16px);
-}
-
-.language-select {
-  background-color: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  color: var(--text);
-  padding: 5px 8px;
-  font-size: 13px;
-  cursor: pointer;
-  outline: none;
-}
-
-.language-select:focus {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(137, 87, 229, 0.2);
 }
 
 .footer {
