@@ -5,22 +5,34 @@ on:
     tags:
       - 'v*'
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
+      # actions/checkout@v4 (Node 20, deprecated) fetches tags by SHA, which the
+      # SHA-256 object format rejects; fetch the tag by ref name instead.
+      - name: Checkout tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b main --object-format=sha256 . || git init -q -b main .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth=1 --no-tags origin "refs/tags/${GITHUB_REF_NAME}"
+          git checkout -q FETCH_HEAD
+          git log -1 --oneline
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: 'lts/*'
           cache: 'npm'
 
       - name: Get version from tag
         id: get_version
-        run: echo "version=${GITHUB_REF#refs/tags/v}" >> $GITHUB_OUTPUT
+        run: echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
 
       - name: Install dependencies
         run: npm ci
