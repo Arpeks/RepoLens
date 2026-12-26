@@ -167,13 +167,18 @@ body {
   margin: 0;
 }
 
-.author-info a {
+.original-info {
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.footer a {
   color: var(--accent);
   font-weight: 500;
   text-decoration: none;
 }
 
-.author-info a:hover {
+.footer a:hover {
   text-decoration: underline;
 }
 

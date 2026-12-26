@@ -12,6 +12,7 @@ export default {
   },
   loading: 'Загрузка...',
   author: {
-    createdBy: 'Автор'
+    createdBy: 'Автор',
+    originalBy: 'Оригинал от'
   }
 };

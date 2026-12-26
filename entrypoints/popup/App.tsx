@@ -197,6 +197,12 @@ function App() {
             Arpeks
           </a>
         </p>
+        <p className="original-info">
+          <span>{t('author.originalBy')} </span>
+          <a href="https://github.com/beilunyang" target="_blank" rel="noopener noreferrer">
+            BeilunYang
+          </a>
+        </p>
       </footer>
     </div>
   );
