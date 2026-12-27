@@ -8,6 +8,7 @@ lerna-debug.log*
 
 .output/
 dist/
+store/
 
 node_modules/
 
